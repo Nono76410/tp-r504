@@ -4,6 +4,9 @@ docker network create tplb
 
 docker build -t im-nginx-lb .
 
+mkdir -p shared1
+mkdir -p shared2
+
 docker run -d --rm \
   --name nginx1 \
   --network tplb \
